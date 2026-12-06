@@ -1,0 +1,6 @@
+{
+  "name": "RepoReel Studio",
+  "description": "Generate 7-chapter vertical 9:16 promo reels from any GitHub repository with AI narration and animated mock-UI scenes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
